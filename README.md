@@ -20,4 +20,8 @@ Aplikasi pencatatan keuangan pribadi berbasis HTML, CSS, dan JavaScript. Bisa di
 - Edit dan hapus transaksi.
 - Ringkasan per bulan, rasio sisa uang, grafik arus kas enam bulan.
 - Pencarian, filter, saran pengelolaan sederhana.
+- Tampilan Spreadsheet seperti Excel: edit sel langsung, tambah baris transaksi, dan tambah kolom catatan khusus.
+- Analisis pendapatan vs pengeluaran, persentase uang terpakai, rata-rata pengeluaran harian aktif, dan rincian kategori.
+- Tampilan Spreadsheet seperti Excel: edit sel langsung, tambah baris transaksi, dan tambah kolom catatan khusus.
+- Analisis pendapatan vs pengeluaran, persentase uang terpakai, rata-rata pengeluaran harian aktif, dan rincian kategori.
 - Backup/impor JSON dan dukungan offline setelah aplikasi pernah dibuka online.
